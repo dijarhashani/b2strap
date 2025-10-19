@@ -1,0 +1,1 @@
+<script src="<?php echo get_template_directory_uri(); ?>/assets/js/b2strap.js?v=1691845065" type="text/javascript"></script>

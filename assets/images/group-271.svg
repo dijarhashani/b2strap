@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="20" viewBox="0 0 200 20">
+  <g id="Group_271" data-name="Group 271" transform="translate(-121 -1596)">
+    <circle id="Ellipse_6" data-name="Ellipse 6" cx="10" cy="10" r="10" transform="translate(151 1596)" fill="#f6eee8"/>
+    <circle id="Ellipse_12" data-name="Ellipse 12" cx="10" cy="10" r="10" transform="translate(241 1596)" fill="#e8914f"/>
+    <circle id="Ellipse_7" data-name="Ellipse 7" cx="10" cy="10" r="10" transform="translate(121 1596)"/>
+    <circle id="Ellipse_13" data-name="Ellipse 13" cx="10" cy="10" r="10" transform="translate(211 1596)" fill="#af3939"/>
+    <g id="Ellipse_10" data-name="Ellipse 10" transform="translate(181 1596)" fill="#fff" stroke="#707070" stroke-width="1">
+      <circle cx="10" cy="10" r="10" stroke="none"/>
+      <circle cx="10" cy="10" r="9.5" fill="none"/>
+    </g>
+    <circle id="Ellipse_11" data-name="Ellipse 11" cx="10" cy="10" r="10" transform="translate(271 1596)" fill="#47cc9f"/>
+    <g id="Ellipse_91" data-name="Ellipse 91" transform="translate(301 1596)" fill="none" stroke="#d2d2d2" stroke-width="1">
+      <circle cx="10" cy="10" r="10" stroke="none"/>
+      <circle cx="10" cy="10" r="9.5" fill="none"/>
+    </g>
+    <path id="Path_517" data-name="Path 517" d="M0,0V10" transform="translate(311 1601)" fill="none" stroke="#707070" stroke-width="1"/>
+    <path id="Path_518" data-name="Path 518" d="M0,0V10" transform="translate(316 1606) rotate(90)" fill="none" stroke="#707070" stroke-width="1"/>
+  </g>
+</svg>
